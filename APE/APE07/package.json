@@ -1,0 +1,13 @@
+{
+  "name": "ape07-busqueda-indexada",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "memoria": "node lab07_busqueda_memoria.js",
+    "indice": "node lab07_indice.js",
+    "consulta": "node lab07_consulta_indexada.js",
+    "todo": "npm run memoria && npm run indice && npm run consulta",
+    "test": "node --test"
+  }
+}
