@@ -1,3 +1,4 @@
+// Isaac 
 // Modulo de busqueda del proyecto: consulta indexada sobre registros de longitud fija.
 // A diferencia del script de laboratorio, lee el bloque completo del ancla (una sola
 // lectura) y busca dentro de el, por lo que admite claves NO consecutivas.
